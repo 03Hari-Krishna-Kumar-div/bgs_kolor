@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Age of Infinite Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.pexels.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="viewport">
+    <div id="parallax-back" class="parallax-layer"></div>
+    <div id="parallax-mid" class="parallax-layer"></div>
+    <div id="world">
+      <div class="ambient-glow glow-gold" style="left:1000px;top:100px"></div>
+      <div class="ambient-glow glow-cyan" style="left:4000px;top:-600px"></div>
+      <div class="ambient-glow glow-red" style="left:1600px;top:2100px"></div>
+      <div class="ambient-glow glow-gold" style="left:4500px;top:2300px"></div>
+      <div class="ambient-glow glow-cyan" style="left:6200px;top:200px"></div>
+      <div class="ambient-glow glow-violet" style="left:-800px;top:1800px"></div>
+      <div class="ambient-glow glow-blue" style="left:-2000px;top:-600px"></div>
+      <div class="ambient-glow glow-red" style="left:-2800px;top:2600px"></div>
+      <div class="ambient-glow glow-gold" style="left:-2000px;top:-2000px"></div>
+
+      <div class="scene bg-human" id="scene-title" data-scene="title" style="left:0px;top:0px;">
+        <div class="scene-inner scene-title-inner">
+          <div class="title-composition">
+            <span class="title-pre">THE AGE OF</span>
+            <span class="title-main gradient-gold">INFINITE</span>
+            <span class="title-post">INTELLIGENCE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-human" id="scene-salary" data-scene="salary" style="left:1200px;top:300px;">
+        <div class="scene-inner">
+          <div class="salary-display">
+            <div class="salary-number">₹1 LAKH / MONTH</div>
+            <div class="salary-question">What <span class="text-orange">problem</span> can <em>you</em> solve?</div>
+            <div class="salary-footnote">Salary is clear. <span class="text-gold">Value?</span> Not so much.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-human" id="scene-value" data-scene="value" style="left:2000px;top:0px;">
+        <div class="scene-inner">
+          <div class="value-split">
+            <div class="value-side value-side-left">
+              <div class="value-label">Clear</div>
+              <div class="value-content text-orange">₹1 LAKH / MONTH</div>
+              <div class="value-content-sub">Salary</div>
+            </div>
+            <div class="value-side value-side-right" id="value-reveal-side">
+              <div class="value-label">Unclear</div>
+              <div class="value-content text-gold">?</div>
+              <div class="value-content-sub">Value</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-human" id="scene-human-limits" data-scene="human-limits" style="left:3200px;top:-600px;">
+        <div class="scene-inner">
+          <div class="limits-band-wrapper">
+            <h2 class="s-heading">Human <span class="text-muted">limits</span> vs. AI <span class="text-gold">access</span></h2>
+            <div class="limits-constrained">
+              <div class="limit-band-item" data-limit="sleep"><div class="limit-visual is-limited"><img src="https://images.pexels.com/photos/36713392/pexels-photo-36713392.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop&q=80" alt="Exhausted professional sleeping at desk" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="handleSemanticImageError(this)"><div class="limit-image-overlay"></div></div><p class="limit-label text-violet">Sleep</p><p class="limit-sub">8 hrs/day</p></div>
+              <div class="limit-band-item" data-limit="memory"><div class="limit-visual is-limited"><img src="https://images.pexels.com/photos/8729724/pexels-photo-8729724.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop&q=80" alt="Person thinking deeply, hand on chin" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="handleSemanticImageError(this)"><div class="limit-image-overlay"></div></div><p class="limit-label text-cyan">Memory</p><p class="limit-sub">Limited recall</p></div>
+              <div class="limit-band-item" data-limit="time"><div class="limit-visual is-limited"><img src="https://images.pexels.com/photos/13014157/pexels-photo-13014157.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop&q=80" alt="Alarm clock showing deadline time pressure" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="handleSemanticImageError(this)"><div class="limit-image-overlay"></div></div><p class="limit-label text-blue">Time</p><p class="limit-sub">Finite hours</p></div>
+            </div>
+            <div class="limit-breakout" data-limit="knowledge">
+              <div class="limit-visual is-open"><img src="https://images.pexels.com/photos/6549856/pexels-photo-6549856.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop&q=80" alt="Person researching with laptop and books" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="handleSemanticImageError(this)"><div class="limit-image-overlay"></div></div>
+              <p class="limit-label text-gold">Knowledge</p>
+              <p class="limit-sub">Now accessible</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-human" id="scene-bottleneck" data-scene="bottleneck" style="left:4200px;top:-400px;">
+        <div class="scene-inner">
+          <div class="bottleneck-portal">
+            <div class="portal-old">Knowledge was the bottleneck</div>
+            <div class="portal-line"></div>
+            <div class="portal-new-label">NOW IT'S</div>
+            <div class="portal-new-items">
+              <span class="portal-item p-item-ask">ASKING</span>
+              <span class="portal-item p-item-judge">JUDGING</span>
+              <span class="portal-item p-item-act">ACTING</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-human" id="scene-asking-judging-acting" data-scene="asking-judging-acting" style="left:4800px;top:-800px;">
+        <div class="scene-inner">
+          <div class="pillar-stack">
+            <div class="pillar-intro">The new bottleneck is</div>
+            <div class="pillar-row">
+              <div class="pillar-item pillar-ask">ASK</div>
+              <div class="pillar-item pillar-judge">JUDGE</div>
+              <div class="pillar-item pillar-act">ACT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-jobs" id="scene-will-ai-take" data-scene="will-ai-take" style="left:1800px;top:1800px;">
+        <div class="scene-inner">
+          <div class="giant-question">Will AI take<br>your job?</div>
+        </div>
+      </div>
+
+      <div class="scene bg-jobs" id="scene-worried-overconfident" data-scene="worried-overconfident" style="left:1200px;top:2400px;">
+        <div class="scene-inner">
+          <div class="split-cinema">
+            <div class="split-cinema-side worried-side">
+              <img src="https://images.pexels.com/photos/3778964/pexels-photo-3778964.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1600&fit=crop&q=80" alt="Worried professional stressed at laptop" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="handleSemanticImageError(this)">
+              <div class="split-cinema-overlay"></div>
+              <div class="split-cinema-label worried-side">WORRIED</div>
+              <div class="split-cinema-quote">"AI is coming for my career"</div>
+              <div class="split-cinema-tag worried-side">ANXIETY</div>
+            </div>
+            <div class="split-cinema-side over-side">
+              <img src="https://images.pexels.com/photos/7648253/pexels-photo-7648253.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1600&fit=crop&q=80" alt="Confident professional smiling with arms crossed" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="handleSemanticImageError(this)">
+              <div class="split-cinema-overlay"></div>
+              <div class="split-cinema-label over-side">OVERCONFIDENT</div>
+              <div class="split-cinema-quote">"AI can't replace ME"</div>
+              <div class="split-cinema-tag over-side">COMPLACENCY</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-jobs" id="scene-wrong-question" data-scene="wrong-question" style="left:2200px;top:2700px;">
+        <div class="scene-inner">
+          <div class="wrong-reveal">
+            <div class="wrong-lead">Both sides are asking the</div>
+            <div class="wrong-text">WRONG<br>QUESTION</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-jobs" id="scene-which-part-cheap" data-scene="which-part-cheap" style="left:2800px;top:2000px;">
+        <div class="scene-inner">
+          <div class="cheap-display">
+            <div class="cheap-strikethrough">"Will AI take my job?"</div>
+            <div class="cheap-lead">Which part of your skill is</div>
+            <div class="cheap-main gradient-white-gold">BECOMING<br>CHEAP</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-challenge" id="scene-rs-5000" data-scene="rs-5000" style="left:4500px;top:2000px;">
+        <div class="scene-inner">
+          <div class="resource-boundary">
+            <div class="boundary-number">₹5,000</div>
+            <div class="boundary-label">Starting capital</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-challenge" id="scene-7-days" data-scene="7-days" style="left:4200px;top:2600px;">
+        <div class="scene-inner">
+          <div class="countdown-visual">
+            <div class="countdown-number">7 DAYS</div>
+            <div class="countdown-bar-track"><div class="countdown-bar-fill"></div></div>
+            <div class="countdown-label">Time to execute</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-challenge" id="scene-rs-1000" data-scene="rs-1000" style="left:4800px;top:2600px;">
+        <div class="scene-inner">
+          <div class="target-visual">
+            <div class="target-ring"><div class="target-ring-inner"></div></div>
+            <div class="target-number">₹1,000</div>
+            <div class="target-label">First earning goal</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-challenge" id="scene-challenge-overview" data-scene="challenge-overview" style="left:4500px;top:2300px;">
+        <div class="scene-inner">
+          <div class="challenge-system">
+            <div class="challenge-path">
+              <div class="challenge-pin pin-start">
+                <div class="challenge-pin-marker pin-start"></div>
+                <div class="challenge-pin-value">₹5,000</div>
+                <div class="challenge-pin-label">Starting capital</div>
+              </div>
+              <div class="challenge-pin pin-time">
+                <div class="challenge-pin-marker pin-time"></div>
+                <div class="challenge-pin-value">7 DAYS</div>
+                <div class="challenge-pin-label">Time constraint</div>
+              </div>
+              <div class="challenge-pin pin-goal">
+                <div class="challenge-pin-marker pin-goal"></div>
+                <div class="challenge-pin-value">₹1,000</div>
+                <div class="challenge-pin-label">First target</div>
+              </div>
+            </div>
+            <div class="challenge-question">WHAT BUSINESS <span class="text-gold">WILL YOU START</span>?</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-usage" id="scene-nouns" data-scene="nouns" style="left:5800px;top:100px;">
+        <div class="scene-inner">
+          <div class="chaos-container" id="chaos-container">
+            <div class="chaos-word" style="left:10%;top:5%;font-size:3.5rem;opacity:0.4;">Startup</div>
+            <div class="chaos-word" style="left:55%;top:15%;font-size:2.5rem;opacity:0.3;transform:rotate(-8deg);">App</div>
+            <div class="chaos-word" style="left:30%;top:50%;font-size:4rem;opacity:0.5;transform:rotate(5deg);">AI</div>
+            <div class="chaos-word" style="left:70%;top:55%;font-size:2.8rem;opacity:0.3;transform:rotate(-5deg);">Business</div>
+            <div class="chaos-word" style="left:40%;top:25%;font-size:3rem;opacity:0.35;transform:rotate(12deg);">Website</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-usage" id="scene-questions" data-scene="questions" style="left:6600px;top:100px;">
+        <div class="scene-inner">
+          <div class="order-questions">
+            <div class="order-question-item" style="color:var(--cyan);">Who is your customer?</div>
+            <div class="order-question-item" style="color:var(--orange);">What problem exactly?</div>
+            <div class="order-question-item" style="color:var(--gold);">Why will they pay you?</div>
+            <div class="order-question-item" style="color:var(--violet);">How will you reach them?</div>
+            <div class="order-question-item" style="color:var(--green);">Where does the ₹5,000 go?</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-usage" id="scene-execution-quote" data-scene="execution-quote" style="left:6200px;top:600px;">
+        <div class="scene-inner">
+          <div class="monumental-quote-text"><span class="mq-cyan">"Execution</span> lives in <span class="mq-gold">questions</span>."</div>
+        </div>
+      </div>
+
+      <div class="scene bg-usage" id="scene-generic-prompt" data-scene="generic-prompt" style="left:-1200px;top:1400px;">
+        <div class="scene-inner">
+          <p class="s-prompt">Same AI. Same student. Same ₹5,000.</p>
+          <div class="weak-interface">
+            <div class="weak-interface-header">
+              <span class="weak-dot"></span>
+              <span class="weak-interface-label">GENERIC PROMPT</span>
+            </div>
+            <div class="weak-interface-body">
+              <div class="weak-prompt-text">"Give me a business idea."</div>
+              <div class="weak-noise">
+                <span class="weak-noise-fragment">idea</span>
+                <span class="weak-noise-fragment">startup</span>
+                <span class="weak-noise-fragment">business plan</span>
+                <span class="weak-noise-fragment">market</span>
+                <span class="weak-noise-fragment">revenue</span>
+                <span class="weak-noise-fragment">growth</span>
+                <span class="weak-noise-fragment">strategy</span>
+                <span class="weak-noise-fragment">funding</span>
+                <span class="weak-noise-fragment">scale</span>
+                <span class="weak-noise-fragment">launch</span>
+                <span class="weak-noise-fragment">product</span>
+                <span class="weak-noise-fragment">MVP</span>
+                <span class="weak-noise-fragment">traction</span>
+                <span class="weak-noise-fragment">pivot</span>
+                <span class="weak-noise-fragment">exit</span>
+              </div>
+            </div>
+          </div>
+          <p class="prompt-result text-muted" style="margin-top:1rem;">→ Generic, broad, almost useless</p>
+        </div>
+      </div>
+
+      <div class="scene bg-usage" id="scene-contextual-prompt" data-scene="contextual-prompt" style="left:-400px;top:1400px;">
+        <div class="scene-inner">
+          <p class="s-prompt">Same AI. Same student. Same ₹5,000.</p>
+          <div class="context-interface">
+            <div class="context-interface-header">
+              <span class="context-dot"></span>
+              <span class="context-interface-label">CONTEXTUAL PROMPT</span>
+            </div>
+            <div class="context-interface-body">
+              <div class="context-prompt-line" id="typewriter-target"></div>
+            </div>
+            <div class="context-interface-footer">
+              <span class="context-footer-dot"></span>
+              <span class="context-footer-text" id="context-footer-text">Context creates direction</span>
+            </div>
+          </div>
+          <p class="prompt-result text-cyan" style="margin-top:1rem;">→ Specific, actionable, self-correcting</p>
+        </div>
+      </div>
+
+      <div class="scene bg-usage" id="scene-what-changed" data-scene="what-changed" style="left:-800px;top:2000px;">
+        <div class="scene-inner">
+          <div class="concept-extract">
+            <div class="concept-extract-lead">What changed?</div>
+            <div class="concept-blocks">
+              <div class="concept-block cb-question">
+                <span class="concept-block-label">Question</span>
+                <span class="concept-block-value">?</span>
+              </div>
+              <div class="concept-block cb-context">
+                <span class="concept-block-label">Context</span>
+                <span class="concept-block-value">⤻</span>
+              </div>
+              <div class="concept-block cb-direction">
+                <span class="concept-block-label">Direction</span>
+                <span class="concept-block-value">→</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-usage" id="scene-direction-missing" data-scene="direction-missing" style="left:-800px;top:2500px;">
+        <div class="scene-inner">
+          <div class="direction-metaphor">
+            <div class="direction-field" id="direction-field">
+              <div class="direction-arrow" id="direction-arrow">
+                <span class="direction-arrow-head"></span>
+              </div>
+            </div>
+            <div class="direction-quotes">
+              <div class="direction-quote-sub">"The intelligence was available."</div>
+              <div class="direction-quote-main"><span class="gradient-gold">"Direction was missing."</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-ecosystem" id="scene-ai-ecosystem" data-scene="ai-ecosystem" style="left:-2500px;top:-800px;">
+        <div class="scene-inner" style="max-width:none;">
+          <div class="constellation" id="constellation">
+            <canvas id="connections-canvas"></canvas>
+            <div class="constellation-center">
+              <div class="slide-label">The ecosystem</div>
+              <h2 class="s-heading" style="font-size:3rem;">AI is no longer just a <span class="text-muted" style="font-weight:300;">chatbot</span></h2>
+            </div>
+            <div class="constellation-origin">
+            <div class="tool-node" data-tool="opencode" data-url="https://opencode.ai" tabindex="0" style="left:-620px;top:-460px;"><div class="tn-icon" style="border-color:rgba(34,211,238,0.3);box-shadow:0 0 20px rgba(34,211,238,0.08);"><img src="images/opencode.svg" alt="OpenCode" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--cyan);">OpenCode</div><div class="tn-cap">AI-assisted coding</div></div>
+            <div class="tool-node" data-tool="ollama" data-url="https://ollama.ai" tabindex="0" style="left:-780px;top:-150px;"><div class="tn-icon" style="border-color:rgba(139,92,246,0.3);box-shadow:0 0 20px rgba(139,92,246,0.08);"><img src="images/ollama.png" alt="Ollama" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--violet);">Ollama</div><div class="tn-cap">Local AI models</div></div>
+            <div class="tool-node" data-tool="n8n" data-url="https://n8n.io" tabindex="0" style="left:-700px;top:160px;"><div class="tn-icon" style="border-color:rgba(249,115,22,0.3);box-shadow:0 0 20px rgba(249,115,22,0.08);"><img src="images/n8n.webp" alt="n8n" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--orange);">n8n</div><div class="tn-cap">Workflow automation</div></div>
+            <div class="tool-node" data-tool="crewai" data-url="https://www.crewai.com" tabindex="0" style="left:-390px;top:390px;"><div class="tn-icon" style="border-color:rgba(236,72,153,0.3);box-shadow:0 0 20px rgba(236,72,153,0.08);"><img src="images/crewai.webp" alt="CrewAI" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--pink);">CrewAI</div><div class="tn-cap">Multi-agent orchestration</div></div>
+            <div class="tool-node" data-tool="comfyui" data-url="https://www.comfyui.app" tabindex="0" style="left:0px;top:390px;"><div class="tn-icon" style="border-color:rgba(236,72,153,0.3);box-shadow:0 0 20px rgba(236,72,153,0.08);"><img src="images/comfyui.webp" alt="ComfyUI" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--pink);">ComfyUI</div><div class="tn-cap">Node-based GenAI workflows</div></div>
+            <div class="tool-node" data-tool="browseruse" data-url="https://browser-use.com" tabindex="0" style="left:390px;top:310px;"><div class="tn-icon" style="border-color:rgba(34,211,238,0.3);box-shadow:0 0 20px rgba(34,211,238,0.08);"><img src="images/browser-use.webp" alt="Browser Use" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--cyan);">Browser Use</div><div class="tn-cap">Browser automation</div></div>
+            <div class="tool-node" data-tool="hyperbrowser" data-url="https://hyperbrowser.ai" tabindex="0" style="left:620px;top:80px;"><div class="tn-icon" style="border-color:rgba(59,130,246,0.3);box-shadow:0 0 20px rgba(59,130,246,0.08);"><img src="images/hyperbrowser.webp" alt="Hyperbrowser" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--blue);">Hyperbrowser</div><div class="tn-cap">Browser infrastructure</div></div>
+            <div class="tool-node" data-tool="openhands" data-url="https://www.all-hands.dev" tabindex="0" style="left:540px;top:-230px;"><div class="tn-icon" style="border-color:rgba(34,197,94,0.3);box-shadow:0 0 20px rgba(34,197,94,0.08);"><img src="images/openhand.webp" alt="OpenHands" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--green);">OpenHands</div><div class="tn-cap">Dev agent workflows</div></div>
+            <div class="tool-node" data-tool="tmux" data-url="https://github.com/tmux/tmux" tabindex="0" style="left:230px;top:-460px;"><div class="tn-icon" style="border-color:rgba(255,184,0,0.3);box-shadow:0 0 20px rgba(255,184,0,0.08);"><img src="images/tmux.webp" alt="tmux / Parallel" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--gold);">tmux / Parallel</div><div class="tn-cap">Parallel workstreams</div></div>
+            <div class="tool-node" data-tool="design-tool" data-url="https://www.figma.com" tabindex="0" style="left:-230px;top:-540px;"><div class="tn-icon" style="border-color:rgba(139,92,246,0.3);box-shadow:0 0 20px rgba(139,92,246,0.08);"><img src="images/opendesign.webp" alt="Design Tool" class="tool-logo" loading="lazy" decoding="async" draggable="false"></div><div class="tn-name" style="color:var(--violet);">Design Tool</div><div class="tn-cap">AI-assisted design</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-ecosystem" id="scene-ten-ten" data-scene="ten-ten" style="left:-2000px;top:-1400px;">
+        <div class="scene-inner">
+          <div class="number-objects">
+            <div class="number-object">
+              <div class="number-obj-value">10</div>
+              <div class="number-obj-label">tools</div>
+            </div>
+            <div class="number-objects-connector"></div>
+            <div class="number-object">
+              <div class="number-obj-value">10</div>
+              <div class="number-obj-label">capabilities</div>
+            </div>
+          </div>
+          <p class="s-statement text-accent" style="font-size:1.8rem;margin-top:1.5rem;">I'm not showing you tool names.<br>I'm showing you a <span class="text-primary" style="font-weight:600;">change in capability</span>.</p>
+        </div>
+      </div>
+
+      <div class="scene bg-ecosystem" id="scene-ai-design" data-scene="ai-design" style="left:-1800px;top:-500px;">
+        <div class="scene-inner">
+          <div class="transform-visual">
+            <div class="transform-tag tt-design">DESIGN</div>
+            <div class="transform-flow">
+              <div class="transform-box">
+                <div class="transform-box-label" style="color:var(--violet);">Idea</div>
+                <div class="transform-box-sub">Intent</div>
+              </div>
+              <div class="transform-arrow-flow">→</div>
+              <div class="transform-box">
+                <div class="transform-box-label" style="color:var(--gold);">Visual Direction</div>
+                <div class="transform-box-sub">Interface structure</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-ecosystem" id="scene-opencode" data-scene="opencode" style="left:-1400px;top:-500px;">
+        <div class="scene-inner">
+          <div class="transform-visual">
+            <div class="transform-tag tt-code">OPENCODE</div>
+            <div class="transform-flow">
+              <div class="transform-box">
+                <div class="transform-box-label" style="color:var(--cyan);">Direction</div>
+                <div class="transform-box-sub">Instruction</div>
+              </div>
+              <div class="transform-arrow-flow">→</div>
+              <div class="transform-box">
+                <div class="transform-box-label" style="color:var(--gold);">Prototype</div>
+                <div class="transform-box-sub">Working project</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-ecosystem" id="scene-multi-agent" data-scene="multi-agent" style="left:-1000px;top:-500px;">
+        <div class="scene-inner">
+          <div class="agent-diagram">
+            <div class="transform-tag tt-agent">PARALLEL</div>
+            <div class="agent-task-node">One Task</div>
+            <div class="agent-split-lines">
+              <div class="agent-split-line"></div>
+              <div class="agent-split-line"></div>
+              <div class="agent-split-line"></div>
+            </div>
+            <div class="agent-nodes">
+              <div class="agent-sub-node">Research</div>
+              <div class="agent-sub-node">Design</div>
+              <div class="agent-sub-node">Code</div>
+              <div class="agent-sub-node">Test</div>
+            </div>
+            <div class="agent-recombine">
+              <div class="agent-recombine-line"></div>
+            </div>
+            <div class="agent-result">Completed Output</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-ecosystem" id="scene-cost-collapsing" data-scene="cost-collapsing" style="left:-2500px;top:100px;">
+        <div class="scene-inner">
+          <div class="compression-visual">
+            <div class="compression-stack" id="compression-stack">
+              <div class="compression-layer cl-idea">IDEA</div>
+              <div class="compression-layer cl-plan">PLAN</div>
+              <div class="compression-layer cl-design">DESIGN</div>
+              <div class="compression-layer cl-prototype">PROTOTYPE</div>
+            </div>
+            <div class="compression-quote">"The cost of accessing<br>specialised capability <span class="gradient-gold">is collapsing</span>."</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-danger" id="scene-risk-overview" data-scene="risk-overview" style="left:-3200px;top:2200px;">
+        <div class="scene-inner">
+          <div class="threat-field">
+            <div class="threat-field-heading">Everything impressive<br>has a <span class="text-red">risk</span></div>
+            <div class="threat-grid">
+              <div class="threat-node">Hallucination</div>
+              <div class="threat-node">Security flaw</div>
+              <div class="threat-node">Scaling mistake</div>
+              <div class="threat-node">False confidence</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-danger" id="scene-one-x-ten-thousand" data-scene="one-x-ten-thousand" style="left:-2600px;top:2800px;">
+        <div class="scene-inner" style="max-width:900px;">
+          <div class="error-multiplication">
+            <div class="equation-display">
+              <span class="eq-part eq-one">1</span>
+              <span class="eq-part eq-op">×</span>
+              <span class="eq-part eq-tenk">10,000</span>
+            </div>
+            <div class="error-field" id="error-field"></div>
+            <p class="eq-caption text-red" style="font-size:2rem;font-weight:300;color:var(--text-secondary);">One mistake, <span style="font-weight:600;color:var(--red);">automated at scale</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-danger" id="scene-without-judgment" data-scene="without-judgment" style="left:-3000px;top:3400px;">
+        <div class="scene-inner">
+          <div class="accelerated-risk-text">ACCELERATED<br>RISK</div>
+        </div>
+      </div>
+
+      <div class="scene bg-final" id="scene-updates" data-scene="updates" style="left:-3500px;top:-2000px;">
+        <div class="scene-inner">
+          <div class="update-progress">
+            <div class="update-progress-item">
+              <div class="update-progress-label"><span style="color:var(--cyan);">AI models</span> are being updated</div>
+              <div class="update-progress-track"><div class="update-progress-fill upf-models" style="width:0%;"></div></div>
+            </div>
+            <div class="update-progress-item">
+              <div class="update-progress-label"><span style="color:var(--violet);">Companies</span> are being updated</div>
+              <div class="update-progress-track"><div class="update-progress-fill upf-companies" style="width:0%;"></div></div>
+            </div>
+            <div class="update-progress-item">
+              <div class="update-progress-label"><span style="color:var(--gold);">Industries</span> are being updated</div>
+              <div class="update-progress-track"><div class="update-progress-fill upf-industries" style="width:0%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-final" id="scene-when-updated" data-scene="when-updated" style="left:-3000px;top:-2400px;">
+        <div class="scene-inner scene-when-updated-inner" style="max-width:1100px;">
+          <div class="final-question" id="final-question-text">WHEN WERE <span class="text-primary">YOU</span><br><span class="gradient-gold">LAST UPDATED</span>?</div>
+        </div>
+      </div>
+
+      <div class="scene bg-final" id="scene-final-message" data-scene="final-message" style="left:-500px;top:-2000px;">
+        <div class="scene-inner">
+          <div class="final-reveal">
+            <div class="final-reveal-p1">The Age of Infinite Intelligence<br>is not about machines becoming human.</div>
+            <div class="final-reveal-p2">It is about humans deciding <span class="text-gold">what they will become</span><br>when intelligence becomes available everywhere.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-final" id="scene-choose-questions" data-scene="choose-questions" style="left:0px;top:-1500px;">
+        <div class="scene-inner">
+          <div class="framework-pillars">
+            <div class="framework-intro">"AI will give us answers."</div>
+            <div class="framework-row">
+              <div class="framework-item">
+                <div class="framework-item-value fw-ask">ASK</div>
+                <div class="framework-item-label">Question</div>
+              </div>
+              <div class="framework-item">
+                <div class="framework-item-value fw-judge">JUDGE</div>
+                <div class="framework-item-label">Evaluate</div>
+              </div>
+              <div class="framework-item">
+                <div class="framework-item-value fw-act">ACT</div>
+                <div class="framework-item-label">Execute</div>
+              </div>
+            </div>
+            <div class="framework-capstone"><span class="text-primary">Humans</span> must still <span class="gradient-gold">choose the questions</span>.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scene bg-final" id="scene-thank-you" data-scene="thank-you" style="left:200px;top:-1000px;">
+        <div class="scene-inner">
+          <div class="thank-you-text">Thank you.</div>
+        </div>
+      </div>
+    </div>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <div id="zone-labels">
+      <div class="zl-item" data-target="title">THE HUMAN QUESTION</div>
+      <div class="zl-item" data-target="human-limits">HUMAN LIMITS</div>
+      <div class="zl-item" data-target="will-ai-take">AI &amp; JOBS</div>
+      <div class="zl-item" data-target="rs-5000">LIVE CHALLENGE</div>
+      <div class="zl-item" data-target="execution-quote">EXECUTION</div>
+      <div class="zl-item" data-target="contextual-prompt">AI DEMO</div>
+      <div class="zl-item" data-target="ai-ecosystem">AI ECOSYSTEM</div>
+      <div class="zl-item" data-target="risk-overview">DANGER</div>
+      <div class="zl-item" data-target="when-updated">FINAL QUESTION</div>
+    </div>
+
+    <div id="hud">
+      <button id="btn-prev" class="hud-btn" aria-label="Previous scene">◀</button>
+      <div id="progress-bar"><div id="progress-fill"></div></div>
+      <button id="btn-next" class="hud-btn" aria-label="Next scene">▶</button>
+      <button id="btn-fullscreen" class="hud-btn hud-btn-sm" aria-label="Toggle fullscreen">⛶</button>
+      <button id="btn-navigator" class="hud-btn hud-btn-sm" aria-label="Presentation navigator">⊞</button>
+    </div>
+  </div>
+
+  <div id="navigator-overlay"></div>
+  <div id="navigator-panel">
+    <div class="nav-header">
+      <span class="nav-title">Presentation</span>
+      <button class="nav-close" aria-label="Close navigator">✕</button>
+    </div>
+    <div class="nav-chapters" id="nav-chapters"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="presentation.js"></script>
+</body>
+</html>
